@@ -35,15 +35,22 @@ def api(url: str) -> dict | list:
 
 
 def fetch_merged_prs() -> list[dict]:
+    """Search returns issues, so merged PRs are picked by pull_request.merged_at.
+
+    Selecting with `is:merged` in the query is not enough: the search index can
+    miss a merged pull request (oras#2365 was absent while the PR itself showed
+    as merged), and the table would silently undercount. Every authored PR is
+    listed instead and the merge timestamp decides.
+    """
     prs: list[dict] = []
     page = 1
     while page <= 10:
         url = (
-            f"{API}/search/issues?q=is:pr+is:merged+author:{LOGIN}"
+            f"{API}/search/issues?q=is:pr+author:{LOGIN}"
             f"&per_page=100&page={page}&sort=updated"
         )
         items = api(url).get("items", [])
-        prs.extend(items)
+        prs.extend(i for i in items if (i.get("pull_request") or {}).get("merged_at"))
         if len(items) < 100:
             break
         page += 1
