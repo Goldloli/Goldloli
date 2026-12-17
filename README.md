@@ -75,7 +75,7 @@
 <summary>📊 全部已合并仓库 · All merged repos</summary>
 
 <!-- contributions:start -->
-**226** 个已合并 PR · **164** 个上游项目 · 合计 **1880.5k** stars
+**227** 个已合并 PR · **164** 个上游项目 · 合计 **1880.8k** stars
 
 <table>
   <tr><th align="left">项目</th><th align="right">Stars</th><th align="left">项目</th><th align="right">Stars</th><th align="left">项目</th><th align="right">Stars</th></tr>
@@ -124,8 +124,8 @@
   <tr><td><a href="https://github.com/progit/progit2-zh">progit/progit2-zh</a></td><td align="right">1.6k</td><td><a href="https://github.com/kizuna-ai-lab/sokuji">kizuna-ai-lab/sokuji</a></td><td align="right">1.6k</td><td><a href="https://github.com/mxsm/rocketmq-rust">mxsm/rocketmq-rust</a></td><td align="right">1.6k</td></tr>
   <tr><td><a href="https://github.com/SteveDunn/Vogen">SteveDunn/Vogen</a></td><td align="right">1.5k</td><td><a href="https://github.com/awslabs/aws-support-tools">awslabs/aws-support-tools</a></td><td align="right">1.5k</td><td><a href="https://github.com/OT-CONTAINER-KIT/redis-operator">OT-CONTAINER-KIT/redis-operator</a></td><td align="right">1.5k</td></tr>
   <tr><td><a href="https://github.com/leancodepl/patrol">leancodepl/patrol</a></td><td align="right">1.5k</td><td><a href="https://github.com/nextcloud/deck">nextcloud/deck</a></td><td align="right">1.4k</td><td><a href="https://github.com/Team-Commonly/commonly">Team-Commonly/commonly</a></td><td align="right">1.4k</td></tr>
-  <tr><td><a href="https://github.com/pschanely/CrossHair">pschanely/CrossHair</a></td><td align="right">1.4k</td><td><a href="https://github.com/pipe-cd/pipecd">pipe-cd/pipecd</a></td><td align="right">1.4k</td><td><a href="https://github.com/marcoroth/herb">marcoroth/herb</a></td><td align="right">1.3k</td></tr>
-  <tr><td><a href="https://github.com/eugenioenko/ttt">eugenioenko/ttt</a></td><td align="right">1.3k</td><td><a href="https://github.com/code-golf/code-golf">code-golf/code-golf</a></td><td align="right">1.3k</td><td><a href="https://github.com/vuejs-translations/docs-zh-cn">vuejs-translations/docs-zh-cn</a></td><td align="right">1.3k</td></tr>
+  <tr><td><a href="https://github.com/pschanely/CrossHair">pschanely/CrossHair</a></td><td align="right">1.4k</td><td><a href="https://github.com/pipe-cd/pipecd">pipe-cd/pipecd</a></td><td align="right">1.4k</td><td><a href="https://github.com/eugenioenko/ttt">eugenioenko/ttt</a></td><td align="right">1.3k</td></tr>
+  <tr><td><a href="https://github.com/marcoroth/herb">marcoroth/herb</a></td><td align="right">1.3k</td><td><a href="https://github.com/code-golf/code-golf">code-golf/code-golf</a></td><td align="right">1.3k</td><td><a href="https://github.com/vuejs-translations/docs-zh-cn">vuejs-translations/docs-zh-cn</a></td><td align="right">1.3k</td></tr>
   <tr><td><a href="https://github.com/YouG-o/YouTube-No-Translation">YouG-o/YouTube-No-Translation</a></td><td align="right">1.3k</td><td><a href="https://github.com/rockbenben/subtitle-translator">rockbenben/subtitle-translator</a></td><td align="right">1.2k</td><td><a href="https://github.com/Oudwins/zog">Oudwins/zog</a></td><td align="right">1.2k</td></tr>
   <tr><td><a href="https://github.com/desplega-ai/agent-swarm">desplega-ai/agent-swarm</a></td><td align="right">1.2k</td><td><a href="https://github.com/cuga-project/cuga-agent">cuga-project/cuga-agent</a></td><td align="right">1.2k</td><td><a href="https://github.com/traccar/traccar-web">traccar/traccar-web</a></td><td align="right">1.2k</td></tr>
   <tr><td><a href="https://github.com/nextcloud/calendar">nextcloud/calendar</a></td><td align="right">1.2k</td><td><a href="https://github.com/GamehunterKaan/AutoPWN-Suite">GamehunterKaan/AutoPWN-Suite</a></td><td align="right">1.2k</td><td><a href="https://github.com/realskyrin/capcap">realskyrin/capcap</a></td><td align="right">1.2k</td></tr>
