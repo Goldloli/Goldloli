@@ -75,7 +75,7 @@
 <summary>📊 全部已合并仓库 · All merged repos</summary>
 
 <!-- contributions:start -->
-**233** 个已合并 PR · **166** 个上游项目 · 合计 **1885.1k** stars
+**233** 个已合并 PR · **166** 个上游项目 · 合计 **1885.3k** stars
 
 <table>
   <tr><th align="left">项目</th><th align="right">Stars</th><th align="left">项目</th><th align="right">Stars</th><th align="left">项目</th><th align="right">Stars</th></tr>
@@ -119,7 +119,7 @@
   <tr><td><a href="https://github.com/LargeModGames/spotatui">LargeModGames/spotatui</a></td><td align="right">1.9k</td><td><a href="https://github.com/itzg/docker-minecraft-bedrock-server">itzg/docker-minecraft-bedrock-server</a></td><td align="right">1.9k</td><td><a href="https://github.com/unicode-org/icu4x">unicode-org/icu4x</a></td><td align="right">1.9k</td></tr>
   <tr><td><a href="https://github.com/kairos-io/kairos">kairos-io/kairos</a></td><td align="right">1.9k</td><td><a href="https://github.com/prusti/prusti">prusti/prusti</a></td><td align="right">1.9k</td><td><a href="https://github.com/Kav-K/GPTDiscord">Kav-K/GPTDiscord</a></td><td align="right">1.8k</td></tr>
   <tr><td><a href="https://github.com/MyIntervals/PHP-CSS-Parser">MyIntervals/PHP-CSS-Parser</a></td><td align="right">1.8k</td><td><a href="https://github.com/wimpysworld/deb-get">wimpysworld/deb-get</a></td><td align="right">1.8k</td><td><a href="https://github.com/project-copacetic/copacetic">project-copacetic/copacetic</a></td><td align="right">1.8k</td></tr>
-  <tr><td><a href="https://github.com/MohammadYounes/rtlcss">MohammadYounes/rtlcss</a></td><td align="right">1.7k</td><td><a href="https://github.com/amd/gaia">amd/gaia</a></td><td align="right">1.7k</td><td><a href="https://github.com/mozilla/pontoon">mozilla/pontoon</a></td><td align="right">1.7k</td></tr>
+  <tr><td><a href="https://github.com/MohammadYounes/rtlcss">MohammadYounes/rtlcss</a></td><td align="right">1.7k</td><td><a href="https://github.com/mozilla/pontoon">mozilla/pontoon</a></td><td align="right">1.7k</td><td><a href="https://github.com/amd/gaia">amd/gaia</a></td><td align="right">1.7k</td></tr>
   <tr><td><a href="https://github.com/InsightSoftwareConsortium/ITK">InsightSoftwareConsortium/ITK</a></td><td align="right">1.7k</td><td><a href="https://github.com/netbox-community/devicetype-library">netbox-community/devicetype-library</a></td><td align="right">1.7k</td><td><a href="https://github.com/gazebosim/gz-sim">gazebosim/gz-sim</a></td><td align="right">1.6k</td></tr>
   <tr><td><a href="https://github.com/triplea-game/triplea">triplea-game/triplea</a></td><td align="right">1.6k</td><td><a href="https://github.com/kizuna-ai-lab/sokuji">kizuna-ai-lab/sokuji</a></td><td align="right">1.6k</td><td><a href="https://github.com/progit/progit2-zh">progit/progit2-zh</a></td><td align="right">1.6k</td></tr>
   <tr><td><a href="https://github.com/mxsm/rocketmq-rust">mxsm/rocketmq-rust</a></td><td align="right">1.6k</td><td><a href="https://github.com/SteveDunn/Vogen">SteveDunn/Vogen</a></td><td align="right">1.5k</td><td><a href="https://github.com/awslabs/aws-support-tools">awslabs/aws-support-tools</a></td><td align="right">1.5k</td></tr>
