@@ -75,12 +75,12 @@
 <summary>📊 全部已合并仓库 · All merged repos</summary>
 
 <!-- contributions:start -->
-**244** 个已合并 PR · **175** 个上游项目 · 合计 **1946k** stars
+**244** 个已合并 PR · **175** 个上游项目 · 合计 **1946.3k** stars
 
 <table>
   <tr><th align="left">项目</th><th align="right">Stars</th><th align="left">项目</th><th align="right">Stars</th><th align="left">项目</th><th align="right">Stars</th></tr>
   <tr><td><a href="https://github.com/EbookFoundation/free-programming-books">EbookFoundation/free-programming-books</a></td><td align="right">404k</td><td><a href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a></td><td align="right">89.5k</td><td><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo</a></td><td align="right">84.7k</td></tr>
-  <tr><td><a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a></td><td align="right">67k</td><td><a href="https://github.com/rclone/rclone">rclone/rclone</a></td><td align="right">61.8k</td><td><a href="https://github.com/moeru-ai/airi">moeru-ai/airi</a></td><td align="right">52.5k</td></tr>
+  <tr><td><a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a></td><td align="right">67.1k</td><td><a href="https://github.com/rclone/rclone">rclone/rclone</a></td><td align="right">61.8k</td><td><a href="https://github.com/moeru-ai/airi">moeru-ai/airi</a></td><td align="right">52.5k</td></tr>
   <tr><td><a href="https://github.com/MHSanaei/3x-ui">MHSanaei/3x-ui</a></td><td align="right">51.9k</td><td><a href="https://github.com/HeyPuter/puter">HeyPuter/puter</a></td><td align="right">44.4k</td><td><a href="https://github.com/maboloshi/github-chinese">maboloshi/github-chinese</a></td><td align="right">41.5k</td></tr>
   <tr><td><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale</a></td><td align="right">41.3k</td><td><a href="https://github.com/doocs/leetcode">doocs/leetcode</a></td><td align="right">36.8k</td><td><a href="https://github.com/alibaba/nacos">alibaba/nacos</a></td><td align="right">33.6k</td></tr>
   <tr><td><a href="https://github.com/milind-soni/OpenMausBot">milind-soni/OpenMausBot</a></td><td align="right">32.9k</td><td><a href="https://github.com/docsifyjs/docsify">docsifyjs/docsify</a></td><td align="right">31.6k</td><td><a href="https://github.com/nextai-translator/nextai-translator">nextai-translator/nextai-translator</a></td><td align="right">25.1k</td></tr>
