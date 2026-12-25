@@ -75,7 +75,7 @@
 <summary>📊 全部已合并仓库 · All merged repos</summary>
 
 <!-- contributions:start -->
-**267** 个已合并 PR · **188** 个上游项目 · 合计 **1991.3k** stars
+**267** 个已合并 PR · **188** 个上游项目 · 合计 **1991.5k** stars
 
 <table>
   <tr><th align="left">项目</th><th align="right">Stars</th><th align="left">项目</th><th align="right">Stars</th><th align="left">项目</th><th align="right">Stars</th></tr>
@@ -83,7 +83,7 @@
   <tr><td><a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a></td><td align="right">68.7k</td><td><a href="https://github.com/rclone/rclone">rclone/rclone</a></td><td align="right">61.9k</td><td><a href="https://github.com/moeru-ai/airi">moeru-ai/airi</a></td><td align="right">52.6k</td></tr>
   <tr><td><a href="https://github.com/MHSanaei/3x-ui">MHSanaei/3x-ui</a></td><td align="right">52.2k</td><td><a href="https://github.com/HeyPuter/puter">HeyPuter/puter</a></td><td align="right">44.4k</td><td><a href="https://github.com/maboloshi/github-chinese">maboloshi/github-chinese</a></td><td align="right">42.3k</td></tr>
   <tr><td><a href="https://github.com/codewhale-hq/Codewhale">codewhale-hq/Codewhale</a></td><td align="right">41.3k</td><td><a href="https://github.com/doocs/leetcode">doocs/leetcode</a></td><td align="right">36.8k</td><td><a href="https://github.com/alibaba/nacos">alibaba/nacos</a></td><td align="right">33.6k</td></tr>
-  <tr><td><a href="https://github.com/milind-soni/OpenMausBot">milind-soni/OpenMausBot</a></td><td align="right">33.2k</td><td><a href="https://github.com/docsifyjs/docsify">docsifyjs/docsify</a></td><td align="right">31.6k</td><td><a href="https://github.com/nextai-translator/nextai-translator">nextai-translator/nextai-translator</a></td><td align="right">25.1k</td></tr>
+  <tr><td><a href="https://github.com/milind-soni/OpenMausBot">milind-soni/OpenMausBot</a></td><td align="right">33.3k</td><td><a href="https://github.com/docsifyjs/docsify">docsifyjs/docsify</a></td><td align="right">31.6k</td><td><a href="https://github.com/nextai-translator/nextai-translator">nextai-translator/nextai-translator</a></td><td align="right">25.1k</td></tr>
   <tr><td><a href="https://github.com/coleam00/Archon">coleam00/Archon</a></td><td align="right">24.2k</td><td><a href="https://github.com/vectordotdev/vector">vectordotdev/vector</a></td><td align="right">23.2k</td><td><a href="https://github.com/Free-TV/IPTV">Free-TV/IPTV</a></td><td align="right">22.8k</td></tr>
   <tr><td><a href="https://github.com/iDvel/rime-ice">iDvel/rime-ice</a></td><td align="right">20.9k</td><td><a href="https://github.com/compiler-explorer/compiler-explorer">compiler-explorer/compiler-explorer</a></td><td align="right">19.2k</td><td><a href="https://github.com/gradle/gradle">gradle/gradle</a></td><td align="right">19k</td></tr>
   <tr><td><a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a></td><td align="right">17.7k</td><td><a href="https://github.com/The-PR-Agent/pr-agent">The-PR-Agent/pr-agent</a></td><td align="right">17.3k</td><td><a href="https://github.com/k2-fsa/sherpa-onnx">k2-fsa/sherpa-onnx</a></td><td align="right">16.9k</td></tr>
